@@ -1,3 +1,5 @@
+> 🌐 **GitHub Pages：** <https://markjinli.github.io/cpu-gpu-viewer/>
+
 # CPU & GPU Viewer
 
 > **Last updated: 2026-06-03** · Data from [CPU-L v2.9.3](https://play.google.com/store/apps/developer?id=iJR+Software) & [GPU-L v2.8.5](https://play.google.com/store/apps/developer?id=iJR+Software)
